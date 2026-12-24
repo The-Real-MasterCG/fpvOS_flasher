@@ -1,6 +1,8 @@
 # fpvOS Flasher
 
-**<https://gehee.github.io/fpvOS_flasher/>**
+> **This page moved to the [fpvOS Companion](https://gehee.github.io/fpvOS_companion/)**
+> ([source](https://github.com/gehee/fpvOS_companion)), which installs, updates
+> and goes back to stock, and does more. The old address sends you there.
 
 > **Experimental: use it at your own risk.** Flashing can leave a device that
 > has to be recovered by hand.
